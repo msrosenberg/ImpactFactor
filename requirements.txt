@@ -1,0 +1,6 @@
+matplotlib>=3.11.2
+numpy>=2.5.5
+tqdm>=4.70.1
+scipy>=1.18.1
+pytest
+mpltern>=1.05
